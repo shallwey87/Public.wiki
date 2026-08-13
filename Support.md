@@ -2,6 +2,8 @@
 <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/eccbe872-99fc-4264-a1d5-29c7311caed8" />
 <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/47880967-1745-471b-87c1-215be62add4a" />
 <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/a70e6ba4-16fd-450c-97f5-43fbd98f6a39" />
+<img width="500" height="500" alt="image" [Download](https://apps.apple.com/us/app/swipe-counter-gesture-tally/id6770397788) src="https://github.com/user-attachments/assets/6a2d1909-a35c-49a3-9089-048e71f7921c" />
+
 
 
 感谢您使用本app，在使用过程中如遇任何软件相关问题请联系 [shallwey@live.com](mailto:shallwey@live.com)
