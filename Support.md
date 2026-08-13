@@ -1,8 +1,9 @@
 
-<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/eccbe872-99fc-4264-a1d5-29c7311caed8" />
+<a href="https://apps.apple.com/us/app/hr-spo2-companion-app/id6781260591">
+  <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/eccbe872-99fc-4264-a1d5-29c7311caed8" />
+</a>
 
-
-<a href="https://apps.apple.com/us/app/settrack-gym-tracker/id6779530682">
+<a href="https://apps.apple.com/us/app/hr-spo2-widget-union/id6773011614">
   <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/47880967-1745-471b-87c1-215be62add4a" />
 </a>
 
