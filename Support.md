@@ -3,7 +3,7 @@
 <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/47880967-1745-471b-87c1-215be62add4a" />
 <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/a70e6ba4-16fd-450c-97f5-43fbd98f6a39" />
 
-<a href="[Download](https://apps.apple.com/us/app/swipe-counter-gesture-tally/id6770397788)">
+<a href="https://apps.apple.com/us/app/swipe-counter-gesture-tally/id6770397788">
   <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/6a2d1909-a35c-49a3-9089-048e71f7921c" />
 </a>
 
