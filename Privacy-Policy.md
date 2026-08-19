@@ -26,7 +26,7 @@ We may update this Privacy Policy from time to time. Any changes will be posted 
 
 **Contact Us**
 
-If you have any questions about this Privacy Policy, please contact us at: [shallwey@live.com](mailto:shallwey@live.com)
+If you have any questions about this Privacy Policy, please contact us at: [shallweysoftware@outlook.com](mailto:shallweysoftware@outlook.com)
 
 
 ## 隐私政策（简体中文）
@@ -57,4 +57,4 @@ If you have any questions about this Privacy Policy, please contact us at: [shal
 
 **联系我们**
 
-如果你对本隐私政策有任何疑问，请通过以下邮箱联系我们：[shallwey@live.com](mailto:shallwey@live.com)
+如果你对本隐私政策有任何疑问，请通过以下邮箱联系我们：[shallweysoftware@outlook.com](mailto:shallweysoftware@outlook.com)
