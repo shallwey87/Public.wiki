@@ -16,6 +16,6 @@
 </a>
 
 
-感谢您使用本app，在使用过程中如遇任何软件相关问题请联系 [shallwey@live.com](mailto:shallwey@live.com)
+感谢您使用本app，在使用过程中如遇任何软件相关问题请联系 [shallweysoftware@outlook.com](mailto:shallweysoftware@outlook.com)
 
-Thanks for using this app! If you run into any software-related issues while using it, feel free to reach out to us at [shallwey@live.com](mailto:shallwey@live.com).
+Thanks for using this app! If you run into any software-related issues while using it, feel free to reach out to us at [shallweysoftware@outlook.com](mailto:shallweysoftware@outlook.com).
