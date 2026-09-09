@@ -19,6 +19,11 @@
   <img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/ef95a1d2-0e33-4dbe-a8d4-d5e00bcbf581" />
 </a>
 
+<a href="https://apps.apple.com/us/app/swipe-counter-gesture-tally/id6770397788">
+  <img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/04b427f5-b803-4062-9e8f-efeec85ef2dd" />
+</a>
+
+
 
 感谢您使用本app，在使用过程中如遇任何软件相关问题请联系 [shallweysoftware@outlook.com](mailto:shallweysoftware@outlook.com)
 
