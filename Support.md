@@ -16,7 +16,7 @@
 </a>
 
 <a href="https://apps.apple.com/us/app/swipe-counter-gesture-tally/id6770397788">
-  <img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/ef95a1d2-0e33-4dbe-a8d4-d5e00bcbf581" />
+  <img width="120" height="120" alt="image" src="https://github.com/user-attachments/assets/ef95a1d2-0e33-4dbe-a8d4-d5e00bcbf581" />
 </a>
 
 <a href="https://apps.apple.com/us/app/swipe-counter-gesture-tally/id6770397788">
