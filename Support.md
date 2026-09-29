@@ -15,11 +15,11 @@
   <img width="120" height="120" alt="image" src="https://github.com/user-attachments/assets/6a2d1909-a35c-49a3-9089-048e71f7921c" />
 </a>
 
-<a href="https://apps.apple.com/us/app/swipe-counter-gesture-tally/id6770397788">
+<a href="https://apps.apple.com/us/app/barometer-on-wrist/id6805385333">
   <img width="120" height="120" alt="image" src="https://github.com/user-attachments/assets/ef95a1d2-0e33-4dbe-a8d4-d5e00bcbf581" />
 </a>
 
-<a href="https://apps.apple.com/us/app/swipe-counter-gesture-tally/id6770397788">
+<a href="https://apps.apple.com/us/app/specwave/id6808551669">
   <img width="120" height="120" alt="image" src="https://github.com/user-attachments/assets/04b427f5-b803-4062-9e8f-efeec85ef2dd" />
 </a>
 
